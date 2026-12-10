@@ -1,7 +1,7 @@
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 // ===== Efek mengetik di Home =====
-const roles = ["Web Developer", "Mahasiswa Program Studi Sistem Informasi", "Pembelajar Teknologi"];
+const roles = ["Web Developer", "Mahasiswa Sistem Informasi", "Pembelajar Teknologi"];
 const typedEl = document.getElementById("typed");
 let roleIndex = 0, charIndex = 0, deleting = false;
 function type() {
